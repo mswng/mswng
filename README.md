@@ -4,6 +4,7 @@
 
 - Email: <a href="mailto:msuong1265@gmail.com" target="_blank">msuong1265@gmail.com</a>
 - LinkedIn: <a href="https://www.linkedin.com/in/suong-doan-327103297/" target="_blank">Suong Doan - Linkedin</a>
+
 ============================
 
 ###  My ACADEMIC PROJECTS
